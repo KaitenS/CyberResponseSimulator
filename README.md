@@ -53,9 +53,58 @@ El proyecto está dirigido principalmente a estudiantes, personas interesadas en
 
 ## 🚀 Instalación y ejecución
 
-### 📋 Requisitos previos
+### Opción 1: jugar con la versión para Windows
 
-**Queda pendiente**
+No necesitas instalar Godot ni Blender para jugar con una versión exportada.
+
+1. Consigue el paquete del juego para **Windows de 64 bits** y extrae todo el archivo ZIP en una carpeta.
+2. Abre **`CyberResponseSimulator.exe`**.
+3. Si el paquete incluye **`CyberResponseSimulator.pck`**, mantenlo en la misma carpeta que el ejecutable. Conserva también los demás archivos incluidos.
+4. En el menú principal, selecciona **Iniciar simulación** y sigue el tutorial.
+
+**Disponibilidad:** actualmente no hay versiones publicadas en [Releases](https://github.com/KaitenS/CyberResponseSimulator/releases). Si no dispones de un paquete exportado, utiliza la opción 2. **Code → Download ZIP** descarga el código fuente, no un ejecutable listo para jugar.
+
+Si encuentras un archivo terminado en `.console.exe`, es un ejecutable auxiliar para diagnóstico; el juego se abre con el `.exe` principal.
+
+### Opción 2: abrir el proyecto en Godot
+
+#### Requisitos previos
+
+- **Godot Engine 4.6.3, edición Standard**, utilizada en las pruebas del proyecto. No se requiere la edición .NET.
+- **Blender instalado** antes de importar el proyecto, porque se incluyen modelos `.blend`.
+- Teclado y ratón.
+- **Git**, únicamente si eliges clonar el repositorio.
+
+No se han establecido requisitos mínimos de hardware mediante pruebas en distintos equipos.
+
+#### Descargar e importar
+
+1. Clona el repositorio:
+
+   ```bash
+   git clone https://github.com/KaitenS/CyberResponseSimulator.git
+   ```
+
+   También puedes seleccionar **Code → Download ZIP** en GitHub y extraer el contenido.
+
+2. Abre Godot y pulsa **Importar**.
+3. Selecciona el archivo **`CyberResponseSimulator/project.godot`**, dentro de la carpeta descargada. Esa subcarpeta contiene el proyecto del juego.
+4. Abre el proyecto y espera a que termine la importación de imágenes, sonidos y modelos.
+5. Si Godot no detecta Blender, configura la ruta de su ejecutable en **Editor → Ajustes del editor → Filesystem → Import → Blender → Blender Path**. Consulta la [documentación de importación de Blender](https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/importing_3d_scenes/available_formats.html#importing-blend-files-directly-within-godot).
+6. Pulsa **F5** para ejecutar el proyecto completo y selecciona **Iniciar simulación** en el menú. **F6** ejecuta únicamente la escena abierta y puede omitir el inicio normal.
+
+No es necesario configurar un servidor, una base de datos ni claves de API.
+
+### Controles básicos
+
+| Control | Acción |
+|---|---|
+| W, A, S, D | Mover al personaje |
+| Ratón | Mirar alrededor |
+| E | Interactuar con computadores, puertas y racks; mantener cuando se solicite |
+| Clic izquierdo | Utilizar las opciones de CyberDesk |
+| Q | Abrir o cerrar el Manual del Analista |
+| Esc | Salir de CyberDesk; abrir la pausa al estar en la oficina |
 
 ---
 
