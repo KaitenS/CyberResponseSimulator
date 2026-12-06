@@ -57,12 +57,12 @@ El proyecto está dirigido principalmente a estudiantes, personas interesadas en
 
 No necesitas instalar Godot ni Blender para jugar con una versión exportada.
 
-1. Consigue el paquete del juego para **Windows de 64 bits** y extrae todo el archivo ZIP en una carpeta.
+1. [Descarga CyberResponse Simulator v0.1.0 para Windows de 64 bits](https://github.com/KaitenS/CyberResponseSimulator/releases/download/v0.1.0/CyberResponseSimulator_v0.1.0_Windows_x64.zip) y extrae todo el archivo ZIP en una carpeta.
 2. Abre **`CyberResponseSimulator.exe`**.
 3. Si el paquete incluye **`CyberResponseSimulator.pck`**, mantenlo en la misma carpeta que el ejecutable. Conserva también los demás archivos incluidos.
 4. En el menú principal, selecciona **Iniciar simulación** y sigue el tutorial.
 
-**Disponibilidad:** actualmente no hay versiones publicadas en [Releases](https://github.com/KaitenS/CyberResponseSimulator/releases). Si no dispones de un paquete exportado, utiliza la opción 2. **Code → Download ZIP** descarga el código fuente, no un ejecutable listo para jugar.
+**Versión de demostración:** consulta las notas y descargas en [Releases](https://github.com/KaitenS/CyberResponseSimulator/releases/tag/v0.1.0). **Code → Download ZIP** descarga el código fuente, no un ejecutable listo para jugar.
 
 Si encuentras un archivo terminado en `.console.exe`, es un ejecutable auxiliar para diagnóstico; el juego se abre con el `.exe` principal.
 
